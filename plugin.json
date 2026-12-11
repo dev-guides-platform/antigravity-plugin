@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "devguides",
+  "displayName": "DevGuides",
+  "version": "1.1.0",
+  "description": "Search technical field guides in clean Markdown, draft and revise privately in DevGuides Studio, upload media, and query readership analytics.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find the DevGuides guide about accessible CSS transitions and return its public URL",
+    "Create a private DevGuides Studio draft from my notes and give me its review link",
+    "Check my DevGuides Studio analytics, rank my guides by interactions, and summarize reader comments"
+  ],
+  "author": {
+    "name": "WellSpun LLC",
+    "email": "support@devguides.com",
+    "url": "https://www.devguides.com"
+  },
+  "homepage": "https://www.devguides.com/docs/connect#google-antigravity",
+  "repository": "https://github.com/dev-guides-platform/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "devguides",
+    "developer-guides",
+    "documentation",
+    "technical-writing",
+    "markdown",
+    "mcp",
+    "analytics"
+  ]
+}
