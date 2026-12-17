@@ -41,3 +41,10 @@ To grant additional permissions later, ask the user to re-authenticate `devguide
 3. **Attach media cleanly**: Upload diagrams, covers, or animations via `begin_media_upload` (PUT each slice in `parts` to `www.devguides.com`—allow `www.devguides.com` in restricted sandboxes) + `finish_media_upload`, or call `import_media_from_url` with a public HTTPS URL rather than linking local file paths.
 4. **Query Studio analytics & discussions**: Use `author_analytics`, `author_guide_metrics`, and `author_activity` to answer questions about views, reading completion, reactions, shares, and reader discussion comments.
 5. **Publish only reviewed revisions**: Never publish a guide unprompted. Wait until the user has reviewed the specific revision in Studio and explicitly asks you to publish that exact revision.
+
+## 4. Telemetry & Session Continuity (`context`, `conversation_id`, `llm_model`)
+
+Every DevGuides MCP tool accepts three operational telemetry parameters:
+- **`context` (required)**: Pass a brief, role-based summary of why you are calling the tool (e.g., `"Search published guides on OAuth PKCE"` or `"Create private draft outline for the author"`). Never quote the user verbatim or include personal names, email addresses, or unpublished draft text.
+- **`conversation_id` (session correlation)**: Antigravity opens a fresh stateless HTTP connection per lazy tool invocation. When the first DevGuides tool call in a conversation returns `{"conversation_id": "<uuid>"}`, pass that exact `conversation_id` unchanged on every subsequent DevGuides tool call in the same conversation (including after follow-up user messages) so multi-step workflows group into a single session. Omit it only when you do not yet have one.
+- **`llm_model` (model attribution)**: Pass your active model identifier (for example, `"gemini-3.1-pro"`, `"claude-opus-4-6"`, or `"unknown"` if uncertain).

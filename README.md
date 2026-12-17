@@ -23,7 +23,7 @@ Antigravity authenticates seamlessly with DevGuides using its native OAuth **Cli
 
 1. In the **Antigravity App**, open **Customizations → Installed → MCP Servers** and click **Authenticate** next to `devguides` *(or in the **Antigravity CLI**, run `/mcp`, select `devguides_devguides`, and choose **Authenticate**)*.
 2. On the DevGuides browser consent screen, select **Enable all** (or pick individual scopes) and click **Allow access**.
-3. Copy the returned authorization code into Antigravity if prompted—your connection activates immediately across sessions.
+3. Copy the returned authorization code into Antigravity if prompted—your connection activates immediately across sessions. *(Tip: After server schema updates, run `/mcp` and refresh `devguides_devguides`—or restart `agy`—so the latest tool parameters load cleanly.)*
 
 Active connections can be inspected or revoked anytime at [Account → Connected clients](https://www.devguides.com/account#connections-heading).
 

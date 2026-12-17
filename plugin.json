@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "devguides",
   "displayName": "DevGuides",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Search technical field guides in clean Markdown, draft and revise privately in DevGuides Studio, upload media, and query readership analytics.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
